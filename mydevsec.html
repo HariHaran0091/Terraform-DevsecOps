@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Welcome — Terraform</title>
+  <style>
+    :root{
+      --bg1: #0f172a;
+      --bg2: #063b6d;
+      --accent1: #ff8a00;
+      --accent2: #ffd46b;
+      --glass: rgba(255,255,255,0.06);
+    }
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--bg1),var(--bg2));font-family:Inter,Arial,sans-serif}
+    .banner{
+      width:min(1100px,94%);
+      border-radius:18px;
+      padding:28px 32px;
+      background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+      box-shadow: 0 10px 30px rgba(2,6,23,0.6), inset 0 1px 0 rgba(255,255,255,0.02);
+      display:grid;grid-template-columns: auto 1fr auto;gap:20px;align-items:center;
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(255,255,255,0.04);
+    }
+    .logo-wrap{width:96px;height:96px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--accent1),var(--accent2));box-shadow:0 6px 18px rgba(255,138,0,0.18);flex-shrink:0;animation:floaty 4s ease-in-out infinite}
+    .logo-mark{width:62px;height:62px;display:grid;place-items:center;font-weight:700;color:#081225;font-size:16px;letter-spacing:0.6px}
+    .content h1{margin:0;font-size:24px;color:#fff;line-height:1.05}
+    .content p{margin:8px 0 0;color:rgba(255,255,255,0.82);font-size:15px}
+    .tag{display:inline-flex;gap:8px;align-items:center;padding:8px 12px;border-radius:999px;background:var(--glass);border:1px solid rgba(255,255,255,0.03);backdrop-filter: blur(4px);color:#e6eefc;font-weight:600}
+    .tag small{opacity:0.92}
+    .cta{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+    .banner p {
+      margin-top: 10px;
+      font-size: 16px;
+      opacity: 0.85;
+    }
+  </style>
+</head>
+<body>
+  <div class="banner">
+    <h1>Welcome — Hariharan did this by using Terraform functions</h1>
+    <p>Stylish banner with gradient text and glassmorphism effect.</p>
+  </div>
+</body>
+</html>
